@@ -1,0 +1,44 @@
+@import url('./root.css');
+@import url('./utils.css');
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+/* game Container */
+.game-area{
+    display: grid;
+    grid-template-columns: repeat(8,1fr);
+    grid-template-rows: repeat(8,1fr);
+    width: min(800px,70vw);
+    aspect-ratio: 1/1;
+
+}
+
+/* options */
+.options-container{
+    display: flex;
+    flex-direction: column;
+}
+
+.box{
+
+}
+.box:nth-child(even)
+{
+    background-color: var(--bg-green);
+}
+.box:nth-child(odd)
+{
+    background-color: var(--bg-light-yellow);
+}
+
+.options-container__btns{
+    display: flex;
+}.options-container__input{
+    display: flex;
+    flex-direction: column;
+}

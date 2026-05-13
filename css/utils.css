@@ -1,0 +1,12 @@
+.btn{
+    border: none;   
+}
+
+.hidden{
+    display: none;
+}
+
+.border
+{
+    border: 1px solid grey;
+}
