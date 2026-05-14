@@ -24,16 +24,15 @@
     flex-direction: column;
 }
 
-.box{
-
+.box-white{
+    background-color: var(--bg-light-yellow);
 }
-.box:nth-child(even)
+.box-green
 {
     background-color: var(--bg-green);
 }
-.box:nth-child(odd)
-{
-    background-color: var(--bg-light-yellow);
+.box{
+
 }
 
 .options-container__btns{
